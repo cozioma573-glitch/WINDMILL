@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WINDMILL</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body class="bg-gray-100">
+
+<div class="grid lg:grid-cols-[250px_1fr] min-h-screen">
+
+    <!-- Sidebar -->
+    <aside class="bg-white shadow-md p-6">
+
+        <h1 class="text-2xl font-bold mb-10">
+            Windmill
+        </h1>
+
+        <ul class="space-y-5">
+
+            <li>
+                <a href="#" class="flex items-center gap-3 font-semibold text-purple-600">
+                    <i class="bi bi-house"></i>
+                    Dashboard
+                </a>
+            </li>
+
+            <li>
+                <a href="#" class="flex items-center gap-3 text-gray-600">
+                    <i class="bi bi-file-earmark-text"></i>
+                    Forms
+                </a>
+            </li>
+
+            <li>
+                <a href="#" class="flex items-center gap-3 text-gray-600">
+                    <i class="bi bi-wallet2"></i>
+                    Cards
+                </a>
+            </li>
+
+            <li>
+                <a href="#" class="flex items-center gap-3 text-gray-600">
+                    <i class="bi bi-pie-chart"></i>
+                    Charts
+                </a>
+            </li>
+
+            <li>
+                <a href="#" class="flex items-center gap-3 text-gray-600">
+                    <i class="bi bi-grid"></i>
+                    Tables
+                </a>
+            </li>
+
+        </ul>
+
+        <button
+            class="mt-10 w-full bg-purple-600 hover:bg-purple-700 text-white py-3 rounded-lg">
+            Create Account +
+        </button>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="p-6">
+
+        <!-- Top Bar -->
+        <div class="bg-white rounded-lg p-4 shadow-sm mb-6">
+
+            <div class="grid md:grid-cols-[1fr_auto] gap-4 items-center">
+
+                <div class="relative">
+
+                    <i class="bi bi-search absolute left-4 top-3 text-gray-400"></i>
+
+                    <input
+                        type="text"
+                        placeholder="Search for projects"
+                        class="w-full border rounded-lg pl-12 py-2 outline-none">
+                </div>
+
+                <div class="flex items-center gap-5 justify-end">
+
+                    <i class="bi bi-moon text-purple-600 text-xl"></i>
+
+                    <i class="bi bi-bell-fill text-purple-600 text-xl"></i>
+
+                    <img src="/images/suit.jpg"
+                        alt=""
+                        class="w-10 h-10 rounded-full object-cover">
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Heading -->
+        <h2 class="text-4xl font-bold mb-6">
+            Dashboard
+        </h2>
+
+        <!-- Banner -->
+        <div
+            class="bg-gradient-to-r from-purple-700 to-purple-500 text-white rounded-lg p-4 mb-8">
+
+            <div class="flex justify-between items-center">
+
+                <p class="font-semibold">
+                    ⭐ Star this project on GitHub
+                </p>
+
+                <a href="#" class="font-medium">
+                    View More
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Cards -->
+        <div class="grid sm:grid-cols-2 xl:grid-cols-4 gap-6 mb-8">
+
+            <!-- Card 1 -->
+            <div class="bg-white rounded-lg p-5 shadow-sm">
+
+                <div class="flex items-center gap-4">
+
+                    <div
+                        class="w-12 h-12 rounded-full bg-orange-100 flex items-center justify-center">
+
+                        <i class="bi bi-people-fill text-orange-500"></i>
+
+                    </div>
+
+                    <div>
+                        <p class="text-gray-500">
+                            Total Clients
+                        </p>
+
+                        <h3 class="text-2xl font-bold">
+                            6389
+                        </h3>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Card 2 -->
+            <div class="bg-white rounded-lg p-5 shadow-sm">
+
+                <div class="flex items-center gap-4">
+
+                    <div
+                        class="w-12 h-12 rounded-full bg-green-100 flex items-center justify-center">
+
+                        <i class="bi bi-wallet-fill text-green-500"></i>
+
+                    </div>
+
+                    <div>
+                        <p class="text-gray-500">
+                            Account Balance
+                        </p>
+
+                        <h3 class="text-2xl font-bold">
+                            $46,760.89
+                        </h3>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Card 3 -->
+            <div class="bg-white rounded-lg p-5 shadow-sm">
+
+                <div class="flex items-center gap-4">
+
+                    <div
+                        class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center">
+
+                        <i class="bi bi-cart-fill text-blue-500"></i>
+
+                    </div>
+
+                    <div>
+                        <p class="text-gray-500">
+                            New Sales
+                        </p>
+
+                        <h3 class="text-2xl font-bold">
+                            376
+                        </h3>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Card 4 -->
+            <div class="bg-white rounded-lg p-5 shadow-sm">
+
+                <div class="flex items-center gap-4">
+
+                    <div
+                        class="w-12 h-12 rounded-full bg-cyan-100 flex items-center justify-center">
+
+                        <i class="bi bi-chat-dots-fill text-cyan-500"></i>
+
+                    </div>
+
+                    <div>
+                        <p class="text-gray-500">
+                            Pending Contacts
+                        </p>
+
+                        <h3 class="text-2xl font-bold">
+                            35
+                        </h3>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Table -->
+        <div class="bg-white rounded-lg shadow-sm overflow-x-auto">
+
+            <table class="w-full">
+
+                <thead class="bg-gray-100">
+
+                    <tr>
+                        <th class="text-left p-4">Client</th>
+                        <th class="text-left p-4">Amount</th>
+                        <th class="text-left p-4">Status</th>
+                        <th class="text-left p-4">Date</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr class="border-b">
+
+                        <td class="p-4">
+
+                            <div class="flex items-center gap-3">
+
+                                <img src="/images/suit - Copy.jpg"
+                                    class="w-12 h-12 rounded-full object-cover">
+
+                                <div>
+
+                                    <h4 class="font-semibold">
+                                        Chandler Jacobi
+                                    </h4>
+
+                                    <p class="text-sm text-gray-500">
+                                        Direct Security Executive
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </td>
+
+                        <td class="p-4">$989.40</td>
+
+                        <td class="p-4">
+                            <span
+                                class="bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm">
+                                Primary
+                            </span>
+                        </td>
+
+                        <td class="p-4">02/03/2020</td>
+
+                    </tr>
+
+                    <tr class="border-b">
+
+                        <td class="p-4">
+
+                            <div class="flex items-center gap-3">
+
+                                <img src="/images/suit - Copy (4).jpg"
+                                    class="w-12 h-12 rounded-full object-cover">
+
+                                <div>
+
+                                    <h4 class="font-semibold">
+                                        Monserrat Marquardt
+                                    </h4>
+
+                                    <p class="text-sm text-gray-500">
+                                        Producer
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </td>
+
+                        <td class="p-4">$471.44</td>
+
+                        <td class="p-4">
+                            <span
+                                class="bg-red-100 text-red-500 px-3 py-1 rounded-full text-sm">
+                                Danger
+                            </span>
+                        </td>
+
+                        <td class="p-4">11/29/2019</td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>
